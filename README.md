@@ -10,7 +10,6 @@ Backend development student at Mansoura National University, Egypt. I study Comp
 ## Currently
 
 - Backend Development track volunteer, IEEE MNU Computer Society
-- Organization Department volunteer, SWUG Mansoura
 - Sophomore, Computer and Communication Engineering (started October 2025)
 
 ## Connect
